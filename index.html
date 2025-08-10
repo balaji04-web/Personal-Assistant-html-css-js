@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="assistant-wrapper">
+    <section class="assistant-card">
+      <h1 class="title">AI Personal Assistant</h1>
+      <img src="original-595aad98d36faea3affbc5e8c5f6d268.gif" alt="AI Assistant" class="assistant-image" />
+      <textarea id="text" class="assistant-textarea" placeholder="Type or speak your request..."></textarea>
+      
+      <div class="button-group">
+        <button id="listen" class="btn primary">🎤 Listen</button>
+        <button id="send" class="btn secondary">🗣 Speak</button>
+      </div>
+
+      <div class="language-selector">
+        <label for="language">Language:</label>
+        <select id="language">
+          <option value="en-IN">English (India)</option>
+          <option value="ta-IN">Tamil</option>
+        </select>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
